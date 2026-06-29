@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "agid-related-repositories-v0.1",
+  "repository": "agid-africa-northern-africa-index",
+  "relatedRepositories": [
+    {
+      "repository": "agid-country-eg",
+      "kind": "country-parent",
+      "region": "northern_africa",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "parentRepository": "agid-africa-northern-africa-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Egypt; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-ma",
+      "kind": "country-parent",
+      "region": "northern_africa",
+      "countryCode": "MA",
+      "countryName": "Morocco",
+      "parentRepository": "agid-africa-northern-africa-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Morocco; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-dz",
+      "kind": "country-parent",
+      "region": "northern_africa",
+      "countryCode": "DZ",
+      "countryName": "Algeria",
+      "parentRepository": "agid-africa-northern-africa-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Algeria; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-ly",
+      "kind": "country-parent",
+      "region": "northern_africa",
+      "countryCode": "LY",
+      "countryName": "Libya",
+      "parentRepository": "agid-africa-northern-africa-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Libya; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-tn",
+      "kind": "country-parent",
+      "region": "northern_africa",
+      "countryCode": "TN",
+      "countryName": "Tunisia",
+      "parentRepository": "agid-africa-northern-africa-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Tunisia; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-eh",
+      "kind": "country-parent",
+      "region": "northern_africa",
+      "countryCode": "EH",
+      "countryName": "Western Sahara",
+      "parentRepository": "agid-africa-northern-africa-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Western Sahara; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-mr",
+      "kind": "country-parent",
+      "region": "northern_africa",
+      "countryCode": "MR",
+      "countryName": "Mauritania",
+      "parentRepository": "agid-africa-northern-africa-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Mauritania; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-sd",
+      "kind": "country-parent",
+      "region": "northern_africa",
+      "countryCode": "SD",
+      "countryName": "Sudan",
+      "parentRepository": "agid-africa-northern-africa-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Sudan; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    }
+  ]
+}

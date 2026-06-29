@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "agid-index-repository-manifest-v0.1",
+  "repository": "agid-africa-northern-africa-index",
+  "kind": "region-index",
+  "owner": "dawnportinfo-design",
+  "canonicalContinent": "africa",
+  "region": "northern_africa",
+  "stage": "wave-0-index",
+  "dataReady": true,
+  "sourcePlanVersion": "agid-africa-repository-creation-plan-v1",
+  "generatedAt": "2026-06-29T05:17:39.122Z",
+  "privacy": {
+    "rawAddressStorage": false,
+    "recipientStorage": false,
+    "precisePrivateCoordinates": false,
+    "witnessMaterial": false,
+    "privateKeys": false
+  },
+  "relatedRepositories": [
+    {
+      "repository": "agid-country-eg",
+      "kind": "country-parent",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-ma",
+      "kind": "country-parent",
+      "countryCode": "MA",
+      "countryName": "Morocco",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-dz",
+      "kind": "country-parent",
+      "countryCode": "DZ",
+      "countryName": "Algeria",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-ly",
+      "kind": "country-parent",
+      "countryCode": "LY",
+      "countryName": "Libya",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-tn",
+      "kind": "country-parent",
+      "countryCode": "TN",
+      "countryName": "Tunisia",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-eh",
+      "kind": "country-parent",
+      "countryCode": "EH",
+      "countryName": "Western Sahara",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-mr",
+      "kind": "country-parent",
+      "countryCode": "MR",
+      "countryName": "Mauritania",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-sd",
+      "kind": "country-parent",
+      "countryCode": "SD",
+      "countryName": "Sudan",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    }
+  ]
+}
