@@ -6,6 +6,7 @@
   "canonicalContinent": "africa",
   "region": "northern_africa",
   "stage": "wave-0-index",
+  "indexReady": true,
   "dataReady": true,
   "sourcePlanVersion": "agid-africa-repository-creation-plan-v1",
   "generatedAt": "2026-06-29T05:17:39.122Z",
@@ -14,7 +15,9 @@
     "recipientStorage": false,
     "precisePrivateCoordinates": false,
     "witnessMaterial": false,
-    "privateKeys": false
+    "privateKeys": false,
+    "carrierOperationalData": false,
+    "proofSecrets": false
   },
   "relatedRepositories": [
     {

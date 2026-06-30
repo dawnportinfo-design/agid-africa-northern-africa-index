@@ -2,10 +2,10 @@
   "schemaVersion": "agid-source-policy-v0.1",
   "repository": "agid-africa-northern-africa-index",
   "sourcePolicy": [
-    "Prefer official government, postal, humanitarian open-data, open GIS, and openly licensed map sources.",
-    "Keep large GIS extracts, tiles, building polygons, search indexes, routing networks, and generated caches outside GitHub.",
-    "Track upstream licenses before publishing any country or territory data pack.",
-    "Postal-weak, no-postal-code, informal, nomadic, disputed, or humanitarian areas require explicit display and source policy before data publication."
+    "Prefer official government, postal, humanitarian open-data, open GIS, hydrographic, and openly licensed map sources.",
+    "Keep large GIS extracts, tiles, building polygons, search indexes, routing networks, humanitarian datasets with personal data, and generated caches outside GitHub.",
+    "Track upstream licenses before publishing any country, city, island, humanitarian, or territory data pack.",
+    "Postal-weak, no-postal-code, informal, nomadic, disputed, humanitarian, island, desert, or special regions require explicit display and source policy before data publication."
   ],
   "noRawMaterial": [
     "raw personal address",
@@ -13,6 +13,8 @@
     "precise private coordinate",
     "witness material",
     "private key",
+    "proof secret",
+    "carrier operational record",
     "personal humanitarian record"
   ]
 }
